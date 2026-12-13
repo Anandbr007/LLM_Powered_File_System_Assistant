@@ -1,13 +1,5 @@
 # LLM-Powered File System Assistant
 
-```
-fs_tools.py             Part A - read_file, list_files, write_file, search_in_file
-llm_file_assistant.py   Part B - OpenRouter tool-calling loop + CLI
-make_sample_resumes.py  Generates the 8 dummy resumes (PDF/DOCX/TXT)
-resumes/                Sample data (fictional people)
-requirements.txt
-```
-
 ## Setup
 
 ```bash
