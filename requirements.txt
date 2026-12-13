@@ -1,0 +1,5 @@
+requests>=2.31
+pypdf>=4.0
+python-docx>=1.0
+# only needed to regenerate the sample data:
+reportlab>=4.0

@@ -1,0 +1,18 @@
+Emma Wilson
+Product Manager
+London, UK | emma.wilson@example.com
+
+SUMMARY
+Product manager with 8 years of experience shipping B2B SaaS products from discovery to launch.
+
+SKILLS
+Roadmapping, SQL, Agile, User Research, Jira
+
+EXPERIENCE
+Senior Product Manager, SaaSly (2019-Present)
+- Owned a product line with 40k users; grew ARR by 30%.
+Business Analyst, ConsultCo (2015-2019)
+- Gathered requirements and wrote specifications.
+
+EDUCATION
+MBA, 2015

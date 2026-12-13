@@ -1,0 +1,18 @@
+Michael Chen
+Java Backend Engineer
+Singapore | michael.chen@example.com
+
+SUMMARY
+Java engineer with 9 years of experience designing high-throughput enterprise systems.
+
+SKILLS
+Java, Spring Boot, Kafka, MySQL, Kubernetes
+
+EXPERIENCE
+Lead Engineer, BankTech (2018-Present)
+- Designed payment services in Java and Spring Boot handling 5k TPS.
+Developer, RetailCo (2014-2018)
+- Maintained Java order management modules.
+
+EDUCATION
+B.Eng Software Engineering, 2014
